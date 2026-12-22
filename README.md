@@ -6,6 +6,10 @@ This project explores customer demographics and purchasing behaviour to understa
 
 The dashboard provides a visual overview of bike purchasing patterns across different customer groups.
 
+## Dashboard Preview
+
+![Bike Sales Dashboard](dashboard_preview.png)
+
 ## Tools Used
 
 - Microsoft Excel
